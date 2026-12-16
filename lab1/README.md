@@ -38,6 +38,12 @@ ctest --test-dir build-debug --output-on-failure
 ./build-debug/cg-lab1
 ```
 
+Если на macOS или Linux вы собрали работу из корня репозитория, запустите её оттуда следующей командой.
+
+```sh
+(cd lab1 && ../build-debug/lab1/cg-lab1)
+```
+
 Для Windows с Visual Studio:
 
 ```powershell
