@@ -9,7 +9,8 @@
 ## Материалы
 
 - [Отчёт PDF](reports/М8О-301БВ-24_Григорьев_Лаб1.pdf)
-- [Отчёт DOCX](reports/М8О-301БВ-24_Григорьев_Лаб1.docx)
+- [Исходник отчёта LaTeX](reports/main.tex)
+- [Общий шаблон отчётов](../report-template.tex)
 - [Исходный код](source/)
 - [Шейдеры](shaders/)
 - [Перспективная проекция](docs/lab1-perspective.png)
@@ -17,13 +18,13 @@
 
 ## Сборка и запуск
 
-Нужны компилятор C++20, CMake 3.20+ и Vulkan SDK.
 ### Быстрый запуск на macOS
 
 Из корня репозитория запустите `./lab1/run-macos.sh`. Скрипт собирает работу и запускает её из каталога `lab1`, где находятся шейдеры. По умолчанию скрипт ищет Vulkan SDK в `~/VulkanSDK/1.4.321.0`. Для другой установки задайте `CG_VULKAN_SDK_ROOT`.
 
 ### Ручная сборка
 
+Нужны компилятор C++20, CMake 3.20+ и Vulkan SDK.
 Команда `glslc` должна быть доступна в PATH. На macOS предварительно подключите
 окружение установленного SDK через его `setup-env.sh`; Vulkan работает через MoltenVK.
 CMake скачивает GLFW, vk-bootstrap, Vulkan Memory Allocator и ImGui.
